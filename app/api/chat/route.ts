@@ -3,7 +3,7 @@ import { createGoogleGenerativeAI } from '@ai-sdk/google';
 
 const google = createGoogleGenerativeAI({
   // custom settings
-  apiKey: 'AIzaSyDCcrf4n0bcd9iHMB-oDlCzMESUXjd_sAI',
+  apiKey: process.env.API_KEY,
 });
 
 export async function POST(req: Request) {
